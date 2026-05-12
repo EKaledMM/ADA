@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.2draft"
+      xmlns:viz="http://www.gexf.net/1.2draft/viz"
+      version="1.2">
+  <graph mode="static" defaultedgetype="undirected">
+    <nodes>
+      <node id="0" label="0">
+        <viz:position x="0.701863665953435" y="0.6799684468301949" z="0.0"/>
+      </node>
+      <node id="1" label="1">
+        <viz:position x="0.851991976237264" y="0.6335681776390348" z="0.0"/>
+      </node>
+      <node id="2" label="2">
+        <viz:position x="0.008243209795100626" y="0.48003103758623356" z="0.0"/>
+      </node>
+      <node id="3" label="3">
+        <viz:position x="0.810711421408238" y="0.6077117740597848" z="0.0"/>
+      </node>
+      <node id="4" label="4">
+        <viz:position x="0.8664604146896991" y="0.1334079661659363" z="0.0"/>
+      </node>
+      <node id="5" label="5">
+        <viz:position x="0.23470498968443254" y="0.6145809447379356" z="0.0"/>
+      </node>
+      <node id="6" label="6">
+        <viz:position x="0.0807965869859133" y="0.5582413189931354" z="0.0"/>
+      </node>
+      <node id="7" label="7">
+        <viz:position x="0.4001872786728391" y="0.02624496946955379" z="0.0"/>
+      </node>
+      <node id="8" label="8">
+        <viz:position x="0.2990422002541202" y="0.48134402676047217" z="0.0"/>
+      </node>
+      <node id="9" label="9">
+        <viz:position x="0.20980619922753108" y="0.6557715949106546" z="0.0"/>
+      </node>
+      <node id="10" label="10">
+        <viz:position x="0.9596073677509447" y="0.7792544402377183" z="0.0"/>
+      </node>
+      <node id="11" label="11">
+        <viz:position x="0.2099349713149069" y="0.49935382836834985" z="0.0"/>
+      </node>
+      <node id="12" label="12">
+        <viz:position x="0.7340024567288055" y="0.7562599949049911" z="0.0"/>
+      </node>
+      <node id="13" label="13">
+        <viz:position x="0.2634559814544377" y="0.021100095291298304" z="0.0"/>
+      </node>
+      <node id="14" label="14">
+        <viz:position x="0.02680922004743147" y="0.7212586492981504" z="0.0"/>
+      </node>
+      <node id="15" label="15">
+        <viz:position x="0.6700133680626095" y="0.861354892729432" z="0.0"/>
+      </node>
+      <node id="16" label="16">
+        <viz:position x="0.016952526969945536" y="0.3244896911961681" z="0.0"/>
+      </node>
+      <node id="17" label="17">
+        <viz:position x="0.3202770122053211" y="0.25852797318601384" z="0.0"/>
+      </node>
+      <node id="18" label="18">
+        <viz:position x="0.2077362370325314" y="0.6636499254246747" z="0.0"/>
+      </node>
+      <node id="19" label="19">
+        <viz:position x="0.9020117007552605" y="0.6465156979617398" z="0.0"/>
+      </node>
+      <node id="20" label="20">
+        <viz:position x="0.98504424717288" y="0.4858826446296708" z="0.0"/>
+      </node>
+      <node id="21" label="21">
+        <viz:position x="0.02383427253627557" y="0.48454172199591894" z="0.0"/>
+      </node>
+      <node id="22" label="22">
+        <viz:position x="0.12145640256563028" y="0.9755115306930796" z="0.0"/>
+      </node>
+      <node id="23" label="23">
+        <viz:position x="0.7529938711242733" y="0.018019042303442645" z="0.0"/>
+      </node>
+      <node id="24" label="24">
+        <viz:position x="0.30956127172292747" y="0.6884956230964477" z="0.0"/>
+      </node>
+      <node id="25" label="25">
+        <viz:position x="0.32337027527395845" y="0.6320341719637633" z="0.0"/>
+      </node>
+      <node id="26" label="26">
+        <viz:position x="0.6119043143477357" y="0.1920120664202013" z="0.0"/>
+      </node>
+      <node id="27" label="27">
+        <viz:position x="0.2844435421200051" y="0.7687146740494494" z="0.0"/>
+      </node>
+      <node id="28" label="28">
+        <viz:position x="0.7379395579251139" y="0.9678706878893637" z="0.0"/>
+      </node>
+      <node id="29" label="29">
+        <viz:position x="0.2909948280486343" y="0.6091735431673169" z="0.0"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="0" target="1" weight="78"/>
+      <edge id="1" source="0" target="3" weight="39"/>
+      <edge id="2" source="0" target="12" weight="31"/>
+      <edge id="3" source="0" target="15" weight="62"/>
+      <edge id="4" source="1" target="3" weight="26"/>
+      <edge id="5" source="1" target="10" weight="73"/>
+      <edge id="6" source="1" target="12" weight="40"/>
+      <edge id="7" source="1" target="19" weight="42"/>
+      <edge id="8" source="1" target="20" weight="91"/>
+      <edge id="9" source="2" target="6" weight="43"/>
+      <edge id="10" source="2" target="16" weight="37"/>
+      <edge id="11" source="2" target="21" weight="49"/>
+      <edge id="12" source="3" target="12" weight="34"/>
+      <edge id="13" source="3" target="19" weight="46"/>
+      <edge id="14" source="4" target="23" weight="62"/>
+      <edge id="15" source="5" target="6" weight="15"/>
+      <edge id="16" source="5" target="8" weight="86"/>
+      <edge id="17" source="5" target="9" weight="56"/>
+      <edge id="18" source="5" target="11" weight="40"/>
+      <edge id="19" source="5" target="18" weight="30"/>
+      <edge id="20" source="5" target="24" weight="97"/>
+      <edge id="21" source="5" target="25" weight="81"/>
+      <edge id="22" source="5" target="27" weight="77"/>
+      <edge id="23" source="5" target="29" weight="34"/>
+      <edge id="24" source="6" target="9" weight="69"/>
+      <edge id="25" source="6" target="11" weight="9"/>
+      <edge id="26" source="6" target="14" weight="76"/>
+      <edge id="27" source="6" target="18" weight="29"/>
+      <edge id="28" source="6" target="21" weight="34"/>
+      <edge id="29" source="7" target="13" weight="33"/>
+      <edge id="30" source="8" target="9" weight="20"/>
+      <edge id="31" source="8" target="11" weight="24"/>
+      <edge id="32" source="8" target="25" weight="67"/>
+      <edge id="33" source="8" target="29" weight="99"/>
+      <edge id="34" source="9" target="11" weight="19"/>
+      <edge id="35" source="9" target="14" weight="79"/>
+      <edge id="36" source="9" target="18" weight="66"/>
+      <edge id="37" source="9" target="24" weight="72"/>
+      <edge id="38" source="9" target="25" weight="49"/>
+      <edge id="39" source="9" target="27" weight="63"/>
+      <edge id="40" source="9" target="29" weight="64"/>
+      <edge id="41" source="10" target="19" weight="67"/>
+      <edge id="42" source="11" target="18" weight="70"/>
+      <edge id="43" source="11" target="21" weight="64"/>
+      <edge id="44" source="11" target="25" weight="29"/>
+      <edge id="45" source="11" target="29" weight="62"/>
+      <edge id="46" source="12" target="15" weight="63"/>
+      <edge id="47" source="14" target="18" weight="60"/>
+      <edge id="48" source="15" target="28" weight="48"/>
+      <edge id="49" source="16" target="21" weight="21"/>
+      <edge id="50" source="18" target="24" weight="45"/>
+      <edge id="51" source="18" target="25" weight="60"/>
+      <edge id="52" source="18" target="27" weight="7"/>
+      <edge id="53" source="18" target="29" weight="37"/>
+      <edge id="54" source="19" target="20" weight="3"/>
+      <edge id="55" source="24" target="25" weight="28"/>
+      <edge id="56" source="24" target="27" weight="81"/>
+      <edge id="57" source="24" target="29" weight="47"/>
+      <edge id="58" source="25" target="27" weight="82"/>
+      <edge id="59" source="25" target="29" weight="52"/>
+      <edge id="60" source="27" target="29" weight="83"/>
+    </edges>
+  </graph>
+</gexf>
